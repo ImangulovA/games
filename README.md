@@ -41,3 +41,34 @@ of the `<script>` in `index.html`. To add a new game, add one entry there.
 Plain static HTML — no build step. The repo is `ImangulovA/games`, served at
 `imangulova.github.io/games/`.
 **Settings → Pages → Source = Deploy from a branch → `main` / root.**
+
+## Inspirations page
+
+`inspirations.html` — a hand-curated list of games by other people: what you do
+there and why it is on the page. Bilingual (RU/EN toggle, key `games_lang`),
+same theme key `games_theme` as the hub, no build step, no fetch — the data is
+the `PICKS` array at the top of the `<script>`, exactly like `GAMES` in
+`index.html`.
+
+To add an entry, prepend one object to `PICKS`:
+
+```js
+{
+  title: 'Knotwords',
+  author: 'Zach Gage & Jack Schlesinger',
+  url:    'https://knotwords.com',
+  shot:   'docs/knotwords.png',   // or null while the screenshot is missing
+  tags:   ['daily', 'words', 'logic'],
+  how:    { ru: 'что там делать', en: 'what you do there' },
+  why:    { ru: 'почему здесь',   en: 'why it is here' },
+  added:  '2026-09-04'
+}
+```
+
+- Screenshots live in `docs/`. Any aspect ratio works — cards crop to 16:9 from
+  the top and a click opens the full image. ~1200px wide is plenty.
+- `shot: null` renders a striped "screenshot coming" strip, so an entry can go
+  up before its picture exists.
+- Tags build the filter bar automatically; no separate list to maintain.
+- A missing language falls back to the other one instead of rendering blank.
+- Don't hotlink other people's images — take your own screenshot.
