@@ -15,6 +15,8 @@ streak, and browse the archive.
 | 🎣 ru-catfishing | https://imangulova.github.io/ru-catfishing/ |
 | 🔤 Anagram Daily | https://imangulova.github.io/anagram-daily/ |
 | 🔡 Анаграмма дня (Russian) | https://imangulova.github.io/ru-anagram-daily/ |
+| ✈️ Куда летим? (Russian) | https://imangulova.github.io/destination_unknown/ |
+| 📜 Акросстих (Russian) | https://imangulova.github.io/acrosstikh/ |
 
 ## How it works
 
