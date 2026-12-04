@@ -145,6 +145,22 @@
   .card-title h2 { margin: 0; font-size: 18px; font-weight: 800; }
   .card-title p { margin: 2px 0 0; color: var(--muted); font-size: 13px; line-height: 1.4; }
 
+  .new-tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 2px 7px;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: #fff;
+    background: #e0404a;
+    border: 2px solid #111;
+    border-radius: 6px;
+    box-shadow: 2px 2px 0 #111;
+    transform: rotate(-4deg);
+    vertical-align: 3px;
+  }
   .badge {
     font-family: var(--mono);
     font-size: 12px;
@@ -314,6 +330,32 @@
   // =========================================================================
   const GAMES = [
     {
+      id: 'worldplay-ru',
+      name: 'Куда летим?',
+      tagline: 'Find the mystery city by flying between cities and reading clues. (Russian)',
+      icon: '✈️',
+      base: '/destination_unknown/',
+      anchor: [2026, 11, 5],
+      prefix: 'worldplay-ru_day',
+      kind: 'platform',
+      isNew: true,
+      shareTitle: 'Куда летим?',
+      badge: '✈️'
+    },
+    {
+      id: 'acrostic-ru',
+      name: 'Акросстих',
+      tagline: 'Solve the clues, their first letters reveal a hidden fact. (Russian)',
+      icon: '📜',
+      base: '/acrosstikh/',
+      anchor: [2026, 11, 5],
+      prefix: 'acrostic-ru_day',
+      kind: 'platform',
+      isNew: true,
+      shareTitle: 'Акросстих',
+      badge: '📜'
+    },
+    {
       id: 'train-tracks',
       name: 'Train Tracks',
       tagline: 'Draw one rail line from entrance to exit.',
@@ -375,30 +417,6 @@
       archivePath: '#archive',
       shareTitle: 'Анаграмма дня',
       badge: '🔡'
-    },
-    {
-      id: 'worldplay-ru',
-      name: 'Куда летим?',
-      tagline: 'Find the mystery city by flying between cities and reading clues. (Russian)',
-      icon: '✈️',
-      base: '/destination_unknown/',
-      anchor: [2026, 11, 5],
-      prefix: 'worldplay-ru_day',
-      kind: 'platform',
-      shareTitle: 'Куда летим?',
-      badge: '✈️'
-    },
-    {
-      id: 'acrostic-ru',
-      name: 'Акросстих',
-      tagline: 'Solve the clues, their first letters reveal a hidden fact. (Russian)',
-      icon: '📜',
-      base: '/acrosstikh/',
-      anchor: [2026, 11, 5],
-      prefix: 'acrostic-ru_day',
-      kind: 'platform',
-      shareTitle: 'Акросстих',
-      badge: '📜'
     }
   ];
 
@@ -646,7 +664,7 @@
     const head = el('div', 'card-head');
     head.appendChild(el('div', 'card-icon', game.icon));
     const titleWrap = el('div', 'card-title');
-    titleWrap.appendChild(el('h2', null, game.name));
+    titleWrap.appendChild(el('h2', null, game.name + (game.isNew ? ' <span class="new-tag">NEW!</span>' : '')));
     titleWrap.appendChild(el('p', null, game.tagline));
     head.appendChild(titleWrap);
 
