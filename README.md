@@ -1,22 +1,32 @@
+# Daily Games (moved)
+
+The hub now lives at the site root: **https://imangulov.uk/**, source in the
+`ImangulovA/ImangulovA.github.io` repo (`index.html`, `inspirations.html`).
+This repo only keeps redirect stubs so the old `/games/` and
+`/games/inspirations.html` links still work. The text below is the README as it
+was before the move (2026-12-04), kept for reference.
+
+---
+
 # Daily Games
 
 A tiny launcher hub for my daily puzzle games, in the spirit of the NYT Games
 page. One place to jump into today's puzzle for each game, see your current
 streak, and browse the archive.
 
-**Live:** https://imangulova.github.io/games/
+**Live:** https://imangulov.uk/
 
 ## Games
 
 | Game | Live |
 |------|------|
-| 🚆 Train Tracks | https://imangulova.github.io/train-tracks/ |
-| 🚢 Battleships  | https://imangulova.github.io/battleships/ |
-| 🎣 ru-catfishing | https://imangulova.github.io/ru-catfishing/ |
-| 🔤 Anagram Daily | https://imangulova.github.io/anagram-daily/ |
-| 🔡 Анаграмма дня (Russian) | https://imangulova.github.io/ru-anagram-daily/ |
-| ✈️ Куда летим? (Russian) | https://imangulova.github.io/destination_unknown/ |
-| 📜 Акросстих (Russian) | https://imangulova.github.io/acrosstikh/ |
+| 🚆 Train Tracks | https://imangulov.uk/train-tracks/ |
+| 🚢 Battleships  | https://imangulov.uk/battleships/ |
+| 🎣 ru-catfishing | https://imangulov.uk/ru-catfishing/ |
+| 🔤 Anagram Daily | https://imangulov.uk/anagram-daily/ |
+| 🔡 Анаграмма дня (Russian) | https://imangulov.uk/ru-anagram-daily/ |
+| ✈️ Куда летим? (Russian) | https://imangulov.uk/destination_unknown/ |
+| 📜 Акросстих (Russian) | https://imangulov.uk/acrosstikh/ |
 
 ## How it works
 
